@@ -135,8 +135,8 @@
 #           15}
 
 
-# eng_yuqori_ball = min(jurnal)
-# eng_pas_ball = max(jurnal)
+# eng_yuqori_ball = max(jurnal)
+# eng_pas_ball = min(jurnal)
 # print(f"Eng yuqori ball {eng_yuqori_ball}, Eng past ball {eng_pas_ball}")
 
 
@@ -207,7 +207,7 @@
 
 # i = 2
 # while i <= 10:
-#     print(i)
+#     print(f"{i}", end = '' )
 #     i += 2
 
 
