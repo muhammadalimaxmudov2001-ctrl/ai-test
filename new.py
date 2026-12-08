@@ -493,4 +493,110 @@
 
 
 
+# kunlar = ("Dushanba", "Seshanba", "Chorshanba", "payshanba", "JUMA", "shanba", "yakshanba")
 
+# print(kunlar[0])
+# print(kunlar[-1])
+# print(len(kunlar))
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# sonlar = [1, 2, 2, 3, 3, 3]
+
+# lululu = set(sonlar)
+
+# print(lululu)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# oquvchi = {"ism": "Muhammadali", "yosh": 14, "shahar": "Nomongon"}
+# oquvchi["sinf"] = 9
+# oquvchi["yosh"] = 15
+# print(oquvchi)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# narx = {"non": 5000, "malina murabbo": 25000, "mandarin": 41000}
+# nomi = input("kungillari nmani xoxlaydi: ")
+
+# if nomi in narx:
+#     print("Bundan bor")
+# else:
+#     print("II okomla bunda tugapti etaga olib kelamizaa")
+
+# son = int(input("Niwta?: "))
+
+# hammasi = narx[nomi] * son
+
+
+# print(hammasi)
