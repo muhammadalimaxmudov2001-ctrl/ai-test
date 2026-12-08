@@ -306,3 +306,191 @@
 
 
 
+
+
+
+# import turtle
+
+# t = turtle.Turtle()
+
+# t.shape("turtle")
+
+# t.speed(1)
+
+# for i in range(2):
+#     t.forward(100)
+#     t.right(90)
+    
+# turtle.done()    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# import turtle
+
+# t = turtle.Turtle()
+
+# t.shape("turtle")
+
+# t.speed(1)
+
+# for i in range(4):
+#     t.forward(100)
+#     t.right(90)
+    
+# turtle.done()    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# import turtle
+
+# t = turtle.Turtle()
+
+# t.shape("turtle")
+
+# t.speed(1)
+
+# for i in range(3):
+#     t.forward(120)
+#     t.left(120)
+    
+# turtle.done()    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# import turtle
+
+# t = turtle.Turtle()
+
+# t.shape("turtle")
+
+# t.speed(1)
+
+# for i in range(5):
+#     t.forward(150)
+#     t.right(144)
+    
+# turtle.done()    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# import turtle
+
+# t = turtle.Turtle()
+
+# t.shape("turtle")
+
+# t.color("black" ,"yellow")
+
+# t.begin_fill()
+
+# t.circle(60)
+
+# t.end_fill()
+
+# t.speed(1)
+
+
+    
+# turtle.done()    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
